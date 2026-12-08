@@ -8,6 +8,7 @@
 - **Umlaufvermögen:** Roh-, Hilfs-, Betriebsstoffe, Kasse, Bank.
 - **Passiva:** Eigenkapital und Fremdkapital.
 - **Eigenkapital = Vermögen − Fremdkapital**
+- **Luca Pacioli** (1445–ca. 1517): italienischer Mathematiker und Mönch, Freund von **Leonardo da Vinci**. Er beschrieb 1494 in seinem Buch *Summa de arithmetica* die **doppelte Buchführung** („Venezianische Methode“) und gilt als **„Vater der Buchhaltung“**. Das Buch wurde gedruckt (Gutenberg) und auf Italienisch statt Latein verfasst. So kannte es jeder.
 - Beispiel: Gründung 1,5 Mio. (EK 1,0 Mio., FK 0,5 Mio.) → Stichtag 1,545 Mio. (EK 1,045 Mio.) → **Gewinn 45.000 EUR**.
 
 ## 8 – Wertschöpfung
